@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fitness Tracker</title>
+
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/trackerPage.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<h1>Daily Tracker</h1>
+
+<nav>
+<a href="index.html">Dashboard</a>
+<a href="search.html">Search</a>
+<a href="tracker.html">Tracker</a>
+</nav>
+</header>
+
+<main>
+
+<h2>Add Meal</h2>
+
+<form id="meal-form">
+
+<input required id="meal-name" placeholder="Meal name">
+
+<input required id="meal-calories" type="number" placeholder="Calories">
+
+<input id="protein" type="number" placeholder="Protein">
+
+<input id="carbs" type="number" placeholder="Carbs">
+
+<input id="fat" type="number" placeholder="Fat">
+
+<button>Add Meal</button>
+
+</form>
+
+<h2>Meal History</h2>
+<div id="meal-list"></div>
+
+<hr>
+
+<h2>Add Workout</h2>
+
+<form id="workout-form">
+
+<input required id="workout-name" placeholder="Workout">
+
+<input required id="duration" type="number" placeholder="Minutes">
+
+<input id="intensity" placeholder="Intensity">
+
+<button>Add Workout</button>
+
+</form>
+
+<h2>Workout History</h2>
+<div id="workout-list"></div>
+
+</main>
+
+</body>
+</html>
